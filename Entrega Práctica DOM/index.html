@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechShop - Filtros Avanzados</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>TechShop</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Productos</a></li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Sección de Filtros Mejorada -->
+        <section class="filtros">
+            <h2>Filtrar Productos</h2>
+            
+            <div class="filtro-grupo">
+                <label for="marca">Marca:</label>
+                <select id="marca">
+                    <option value="todas">Todas las marcas</option>
+                    <option value="HP">HP</option>
+                    <option value="Apple">Apple</option>
+                    <option value="Dell">Dell</option>
+                    <option value="Asus">Asus</option>
+                </select>
+            </div>
+
+            <div class="filtro-grupo">
+                <label for="disco">Capacidad de disco:</label>
+                <select id="disco">
+                    <option value="todas">Cualquier capacidad</option>
+                    <option value="256">256GB</option>
+                    <option value="512">512GB</option>
+                    <option value="1000">1TB o más</option>
+                </select>
+            </div>
+
+            <div class="filtro-grupo">
+                <label for="precio">Precio máximo: <span id="precio-valor">€1000</span></label>
+                <input type="range" id="precio" min="0" max="1000" value="1000" step="50">
+            </div>
+
+            <button id="btn-filtrar">Aplicar Filtros</button>
+            <button id="btn-reset">Resetear Filtros</button>
+        </section>
+
+        <!-- Sección de Productos -->
+        <section class="productos" id="productos-container"></section>
+    </main>
+
+    <footer>
+        <p>© 2023 TechShop. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+<head></head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechShop - Filtros Avanzados</title>
+    <link rel="stylesheet" href="./style.css"> <!-- Corregido: añadido ./ -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+</html>
